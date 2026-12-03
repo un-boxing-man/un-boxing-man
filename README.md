@@ -28,11 +28,11 @@
 ### 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Day#2 Monopoly Token Advent Calendar  | #monopoly #adventcalendar #unboxing](https://www.youtube.com/shorts/f-xYj0P9bmA)
+- [Day#1 Monopoly Token Advent Calendar  | #monopoly #adventcalendar #unboxing](https://www.youtube.com/shorts/eXGI1yKVpic)
 - [Un Boxing Ubiquiti Package Pt1 | cloud gateway Fiber | Pro XG 8 POE | #ubiquiti #ubiquitinetworks](https://www.youtube.com/shorts/nJkaGC-bvvg)
 - [Un Boxing The EcoFlow Wave 3 Portable Air Conditioner | #ecoflow #unboxing #wave3](https://www.youtube.com/shorts/D9vAIylBoyY)
 - [Un Boxing The Steelseries Arctis Nova 7 Headphones | #steelseries #cat #unboxing](https://www.youtube.com/shorts/s3HWHP6xp9I)
-- [Un Boxing The predator 5000 dual fuel inverter generator | #generator  #unboxing](https://www.youtube.com/shorts/qN_QrY3rctM)
-- [Un Boxing The DJI Mic 3 | #dji #djimic3 #unboxingvideo #unboxing #tech](https://www.youtube.com/shorts/LqUf1NdHXDA)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://youtube.com/unboxingman2004)
