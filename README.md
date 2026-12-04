@@ -28,11 +28,11 @@
 ### 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Day #3 Monopoly Token Advent Calendar  | #monopoly #adventcalendar #unboxing](https://www.youtube.com/shorts/Bd64fvWlfaU)
 - [Days 1&amp;2 Hot Wheels Advent Calendar 2026 | #adventcalendar #unboxing #hotwheels](https://www.youtube.com/shorts/-9XTszwEVk4)
 - [Day#2 Monopoly Token Advent Calendar  | #monopoly #adventcalendar #unboxing](https://www.youtube.com/shorts/f-xYj0P9bmA)
 - [Day#1 Monopoly Token Advent Calendar  | #monopoly #adventcalendar #unboxing](https://www.youtube.com/shorts/eXGI1yKVpic)
 - [Un Boxing Ubiquiti Package Pt1 | cloud gateway Fiber | Pro XG 8 POE | #ubiquiti #ubiquitinetworks](https://www.youtube.com/shorts/nJkaGC-bvvg)
-- [Un Boxing The EcoFlow Wave 3 Portable Air Conditioner | #ecoflow #unboxing #wave3](https://www.youtube.com/shorts/D9vAIylBoyY)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://youtube.com/unboxingman2004)
