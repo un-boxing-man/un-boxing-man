@@ -28,11 +28,11 @@
 ### 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Day #7 Hot Wheels Advent Calendar 2026 | #adventcalendar #unboxing #hotwheels](https://www.youtube.com/shorts/YJe7zu3i68w)
 - [Day #6 Monopoly Token Advent Calendar  | #monopoly #adventcalendar #unboxing](https://www.youtube.com/shorts/RkG4U2e5vEE)
 - [Day #6 Hot Wheels Advent Calendar 2026 | #adventcalendar #unboxing #hotwheels](https://www.youtube.com/shorts/0tSh94KRRzI)
 - [Day #5 Monopoly Token Advent Calendar  | #monopoly #adventcalendar #unboxing](https://www.youtube.com/shorts/TYJPLhyCtsA)
 - [Day #5 Hot Wheels Advent Calendar 2026 | #adventcalendar #unboxing #hotwheels](https://www.youtube.com/shorts/4XeYW82fDEE)
-- [Day #4 Monopoly Token Advent Calendar  | #monopoly #adventcalendar #unboxing](https://www.youtube.com/shorts/GeCpEjBF88Y)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://youtube.com/unboxingman2004)
